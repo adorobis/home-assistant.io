@@ -64,6 +64,12 @@ The following entities will be added, if they are supported by the MusicCast dev
   - Set the vertical position of the dialogues in the surround system
 - DTS Dialogue Control (configuration, zone level)
   - Control the volume of dialogues for DTS:X content
+- Balance (configuration, zone level)
+  - Set the balance between the left and right speakers
+- Volume (dB) (configuration, zone level)
+  - Set the volume in decibels
+- Auro-Matic Strength (configuration, zone level)
+  - Set the strength of the Auro-Matic upmixer
 
 ### Select entities
 
@@ -72,6 +78,10 @@ The following entities will be added, if they are supported by the MusicCast dev
   - Set the display brightness
 - Speaker Pattern (configuration, device level)
   - Select one of the speaker setups stored on the device
+- Auro-3D Listening Mode (configuration, zone level)
+  - Select how Auro-3D plays the audio
+- Auro-Matic Preset (configuration, zone level)
+  - Select the preset of the Auro-Matic upmixer
 - Surround Decoder Type (configuration, zone level)
   - If sound program is set to surround decoder, the decoder type can be selected here
 - Sleep (configuration, zone level)
@@ -108,6 +118,12 @@ The following entities will be added, if they are supported by the MusicCast dev
   - Adjusts the volume of high and low frequency levels for better sound at low volume
 - Surround AI (configuration, zone level)
   - Lets the device adjust the surround effect to the content that is playing
+- HDMI Out 1 to 3 (configuration, device level)
+  - Turn the HDMI outputs on or off
+- Adaptive DSP Level (configuration, zone level)
+  - Adjusts the level of the sound program effect to the volume
+- Mono (configuration, zone level)
+  - Play the audio in mono
 
 ## Troubleshooting
 
