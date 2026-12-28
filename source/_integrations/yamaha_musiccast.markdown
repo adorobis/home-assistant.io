@@ -21,6 +21,8 @@ The Yamaha MusicCast {% term integration %} implements the grouping actions. The
 
 The MusicCast {% term integration %} supports the Home Assistant media browser for all streaming services, your device supports. For services such as Deezer, you have to log in using the official MusicCast app. In addition, local HTTP URLs can be played back using this action. This includes the Home Assistant text-to-speech actions.
 
+On devices with a play queue, entries of the device's media library can be added to it with the `enqueue` option of the play media action (`add`, `next`, or `play`). The clear playlist action clears the queue. Presets and URLs can't be added to the queue.
+
 It is also possible to recall NetUSB presets using the play media action. To do so "presets:<preset_num>" has to be used as `media_content_id` in the action.
 
 ### Examples:
