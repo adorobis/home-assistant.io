@@ -36,6 +36,23 @@ data:
   media_content_id: "http://192.168.188.18:8123/local/sound_files/doorbell-front.mp3"
 ```
 
+This example also sends the title, artist, album, and cover art, which the device then shows. The cover art must be reachable for the device without a login:
+
+```yaml
+action: media_player.play_media
+target:
+  entity_id: media_player.buro
+data:
+  media_content_type: "music"
+  media_content_id: "http://192.168.188.18:8123/local/music/song.mp3"
+  extra:
+    title: "Song title"
+    thumb: "http://192.168.188.18:8123/local/music/cover.jpg"
+    metadata:
+      artist: "Artist"
+      albumName: "Album"
+```
+
 This example call shows how to call netusb preset 1:
 
 ```yaml
