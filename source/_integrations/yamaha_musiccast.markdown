@@ -58,6 +58,10 @@ Depending on the features supported by the device, several entities will be adde
 ### Button entities
 
 The following entities will be added, if they are supported by the MusicCast device:
+- Restart (configuration, device level)
+  - Restarts the device
+- Restart network module (configuration, device level)
+  - Restarts only the network module, which handles streaming
 - Open/close CD tray (device level)
   - Opens or closes the tray of the CD player
 
