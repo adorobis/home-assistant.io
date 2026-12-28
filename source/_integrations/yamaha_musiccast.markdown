@@ -65,6 +65,10 @@ The following entities will be added, if they are supported by the MusicCast dev
 - DTS Dialogue Control (configuration, zone level)
   - Control the volume of dialogues for DTS:X content
 
+### Scene entities
+
+For AV receivers with scenes, a scene {% term entity %} is added for every scene of each zone. Activating it recalls the scene that is stored on the device, like the scene buttons on its remote control.
+
 ### Select entities
 
 The following entities will be added, if they are supported by the MusicCast device:
