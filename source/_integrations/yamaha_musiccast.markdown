@@ -55,6 +55,12 @@ data:
 
 Depending on the features supported by the device, several entities will be added for every MusicCast Device. Some of the entities are related to the MusicCast device and some are related to a zone of the device. All device and main zone related entities will be assigned to the Home Assistant device of the main zone. Entities related to other zones will be assigned to the Home Assistant device of the corresponding zone.
 
+### Button entities
+
+The following entities will be added, if they are supported by the MusicCast device:
+- Open/close CD tray (device level)
+  - Opens or closes the tray of the CD player
+
 ### Number entities
 
 The following entities will be added, if they are supported by the MusicCast device:
