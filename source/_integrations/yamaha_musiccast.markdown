@@ -17,6 +17,10 @@ The Yamaha MusicCast {% term integration %} implements the grouping actions. The
 - It is not possible to let mediaplayer entities of the same device (e.g., different zones) be in distinct groups.
 - If a non-main zone is the master of a group, it is not possible to let other mediaplayers of the same device join this group.
 
+## CD player
+
+On devices with a CD player, you can play, pause, stop, and skip tracks while the CD input is selected. The media player shows the track number and position and, if the disc has CD-Text, the title, artist, and album.
+
 ## Play media functionality
 
 The MusicCast {% term integration %} supports the Home Assistant media browser for all streaming services, your device supports. For services such as Deezer, you have to log in using the official MusicCast app. In addition, local HTTP URLs can be played back using this action. This includes the Home Assistant text-to-speech actions.
